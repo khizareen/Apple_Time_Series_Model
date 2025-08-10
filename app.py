@@ -72,7 +72,6 @@ forecast_index = pd.date_range(
 
 ax.plot(forecast_index, forecast_df["mean"], label="Forecast", color="red")
 ax.fill_between(
-    date,
     forecast_index,
     forecast_df["mean_ci_lower"],
     forecast_df["mean_ci_upper"],
